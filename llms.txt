@@ -1,0 +1,19 @@
+# My Party Place, Inc
+> Lakeside outdoor event venue in Mandarin, Jacksonville, Florida. A bit of country right in the heart of a city: 5-acre spring-fed lake, pool and lawn, BBQ pavilion, sand volleyball, playground. Weddings, company picnics, private parties. (Design preview; not the live business site.)
+
+- Address: 11199 Lake Bluff Rd, Jacksonville, FL 32257
+- Phone: (904) 813-8287
+- Email: MyPartyPlaceInc@Yahoo.com
+- Availability: call to check availability
+- Google Business Profile: https://www.google.com/maps?cid=14435166513289632431
+- Rating: 4.8 on Google
+- Hosts: Bill & Reba
+
+## Pages
+- [Home](https://rgwebd.github.io/partyplace-fast-demo/)
+- [Events](https://rgwebd.github.io/partyplace-fast-demo/events.html): weddings, company events, private parties, rentals
+- [Pricing](https://rgwebd.github.io/partyplace-fast-demo/pricing.html): $350 up to 20 guests, $550 for 21-40, $800 for 41-60, $1,100 for 61-80, $1,500 for 81-100, plus $250/hour; event insurance required
+- [Gallery](https://rgwebd.github.io/partyplace-fast-demo/gallery.html)
+- [About](https://rgwebd.github.io/partyplace-fast-demo/about.html)
+- [Reviews](https://rgwebd.github.io/partyplace-fast-demo/reviews.html)
+- [Contact](https://rgwebd.github.io/partyplace-fast-demo/contact.html)

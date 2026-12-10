@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /
+
+Sitemap: https://rgwebd.github.io/partyplace-fast-demo/sitemap.xml
